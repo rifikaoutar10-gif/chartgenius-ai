@@ -1,0 +1,8 @@
+
+{
+  "name": "ChartGenius AI Trader",
+  "description": "A mobile-first trading companion that analyzes market screenshots using AI to identify trends, patterns, and levels, alongside a built-in trading journal for tracking performance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
